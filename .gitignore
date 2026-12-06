@@ -1,0 +1,21 @@
+# data caches (large, regenerable)
+*_cache*.json
+*_cache*.jsonl
+maude_cache*
+
+# run outputs
+maude_product_codes*.csv
+!examples/maude_product_codes.csv
+smoke_out*.csv
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

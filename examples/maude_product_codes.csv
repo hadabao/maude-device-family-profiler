@@ -1,0 +1,11 @@
+﻿product_code,family,device_name,device_class,medical_specialty,total_2005_2024,n_2005,n_2006,n_2007,n_2008,n_2009,n_2010,n_2011,n_2012,n_2013,n_2014,n_2015,n_2016,n_2017,n_2018,n_2019,n_2020,n_2021,n_2022,n_2023,n_2024
+OYC,infusion_pumps,"Pump, Infusion, Insulin, To Be Used With Invasive Glucose Sensor",3,Unknown,872466,1,0,34,54,21,0,5,7387,14265,64913,105309,96963,132643,106242,99202,74582,50917,77938,24388,17602
+QFG,infusion_pumps,Alternate Controller Enabled Insulin Infusion Pump,2,Clinical Chemistry,695546,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,30522,74701,129119,188014,273190
+LZG,infusion_pumps,"Pump, Infusion, Insulin",2,General Hospital,512637,3209,4099,5110,5711,9471,10174,12854,18365,30055,49182,69137,56584,44472,32652,29027,32588,31522,28225,21972,18228
+MKJ,defibrillators,Automated External Defibrillators (Non-Wearable),3,Cardiovascular,237487,3337,3432,3958,4752,6782,7399,8171,9732,14954,15399,16129,17063,16684,16591,16861,16197,16300,14867,13766,15113
+NIK,defibrillators,"Defibrillator, Automatic Implantable Cardioverter, With Cardiac Resynchronization (Crt-D)",3,Unknown,151281,558,355,924,3021,4177,5669,5944,5583,7373,10731,7828,13255,16265,8348,7266,9609,10134,10646,11897,11698
+MVK,defibrillators,Wearable Automated External Defibrillator,3,Unknown,129101,95,144,446,690,946,1363,1975,3375,3805,5086,8415,9463,10853,9941,9894,11904,12466,12667,12988,12585
+NVY,defibrillators,Permanent Defibrillator Electrodes,3,Unknown,119347,6,23,50,63,102,1797,6004,8524,7224,9530,8839,8567,8452,8322,8325,8021,8059,7637,10440,9362
+GEI,electrosurgery,"Electrosurgical, Cutting & Coagulation & Accessories",2,"General, Plastic Surgery",99027,1129,1843,2796,2555,3591,3375,4462,5216,4897,4908,4936,5616,6073,6545,7067,6491,6354,6103,7176,7894
+NAY,surgical_robots,"System, Surgical, Computer Controlled Instrument",2,"Gastroenterology, Urology",54972,55,23,133,224,381,623,501,1552,6217,6135,1722,1077,1049,1074,1154,1558,1997,5727,10898,12872
+BSZ,anesthesia,"Gas-Machine, Anesthesia",2,Anesthesiology,32879,159,107,132,104,85,97,87,89,308,279,572,2135,2355,2589,1957,2687,3123,4352,5595,6067

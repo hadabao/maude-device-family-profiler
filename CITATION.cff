@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "openFDA MAUDE device-family profiler"
+abstract: "Computes exact medical device adverse-event report counts from the US FDA MAUDE database, grouped by FDA product code and device family, for a given observation window."
+version: 3.0.0
+date-released: "2026-12-06"
+license: MIT
+type: software
+authors:
+  - family-names: "FamilyName"
+    given-names: "GivenName"
+    affiliation: "Department of Medical Engineering, <Hospital>, Beijing, China"
+repository-code: "https://github.com/hadabao/maude-device-family-profiler"
+keywords:
+  - medical device
+  - MAUDE
+  - openFDA
+  - post-market surveillance
+  - clinical engineering
+  - adverse event reporting

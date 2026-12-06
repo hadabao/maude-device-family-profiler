@@ -1,0 +1,13 @@
+{
+  "_comment": "Example custom family map for a hospital biomedical engineering department. Keys are family names; values are lowercase substrings matched against the FDA generic device name. Pass with --families-json examples/families.json. Order matters: a product code joins the first family it matches.",
+  "infusion_pumps": ["infusion pump", "syringe pump"],
+  "ventilators": ["ventilator"],
+  "anesthesia_machines": ["anesthesia", "gas-machine"],
+  "patient_monitors": ["monitor, physiological", "monitor, cardiac"],
+  "defibrillators": ["defibrillator"],
+  "dialysis": ["hemodialysis", "dialyzer"],
+  "electrosurgery": ["electrosurgical"],
+  "endoscopy": ["endoscope", "laparoscope"],
+  "imaging": ["computed tomography", "magnetic resonance", "ultrasound", "x-ray"],
+  "surgical_robots": ["surgical, computer controlled", "robotically"]
+}
