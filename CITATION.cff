@@ -7,9 +7,9 @@ date-released: "2026-12-06"
 license: MIT
 type: software
 authors:
-  - family-names: "FamilyName"
-    given-names: "GivenName"
-    affiliation: "Department of Medical Engineering, <Hospital>, Beijing, China"
+  - family-names: "RAN"
+    given-names: "Ziyin"
+    affiliation: "Department of Medical Engineering, Beijing Jishuitan Hospital, Capital Medical University, Beijing, China"
 repository-code: "https://github.com/hadabao/maude-device-family-profiler"
 keywords:
   - medical device
